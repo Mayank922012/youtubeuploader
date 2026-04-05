@@ -8,8 +8,8 @@
 // Steps: console.cloud.google.com → New Project → Enable YouTube Data API v3
 //        → Credentials → OAuth 2.0 Client ID → Web Application
 const CONFIG = {
-  CLIENT_ID: '719718271775-5eeec8l4qiricov0b0h0h3rm6io6eb7a.apps.googleusercontent.com',
-  API_KEY: 'AIzaSyCmcCl2mPbSkOtorPsYEuA47u64nRgKglI',
+  CLIENT_ID: '1075353413623-99odn7pd175d8phaq5q1uliriepuvl17.apps.googleusercontent.com',
+  API_KEY: 'AIzaSyAdsdpNbsx7KY18QZ1KkJkMII6IERX9tRQ',
   SCOPES: [
     'https://www.googleapis.com/auth/youtube.upload',
     'https://www.googleapis.com/auth/youtube',
